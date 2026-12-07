@@ -65,7 +65,7 @@ The full **Agent Security Pack** includes everything above, plus:
 
 ## Get the full pack
 
-**Buy the full Agent Security Pack:** <BUY_LINK_PLACEHOLDER>
+**Buy the full Agent Security Pack:** https://garrs27.gumroad.com/l/ywcggy
 
 ## Who this is for
 
