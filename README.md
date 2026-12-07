@@ -67,6 +67,9 @@ The full **Agent Security Pack** includes everything above, plus:
 
 **Buy the full Agent Security Pack:** https://garrs27.gumroad.com/l/ywcggy
 
+
+📬 Business inquiries: garrfreelance@gmail.com
+
 ## Who this is for
 
 - Operators running autonomous or semi-autonomous agents that read external
